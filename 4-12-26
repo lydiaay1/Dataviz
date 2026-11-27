@@ -1,0 +1,55 @@
+## Partie 1 : Intégrité des visualisations (règles 17 à 25)
+
+Règle 17 Échelle appropriée
+
+Problème : la base d’un graphique en barres est tronquée : l’axe ne commence pas à zéro.
+Conséquence : la différence visuelle entre les barres est exagérée. Un écart de 5 % peut avoir l’air d’un écart du simple au double.
+Correction : faire commencer l’axe à zéro pour les barres.
+
+Règle 18 Type de graphique
+
+Problème : le type de graphique est choisi pour le style et non selon la structure des données ou la question posée.
+Conséquence : l’encodage ne correspond pas aux données, ce qui fausse la lecture. Par exemple, relier par une ligne des catégories sans ordre suggère une évolution qui n’existe pas.
+Correction : choisir des lignes pour les séries temporelles, des barres pour les catégories, des nuages de points pour les relations et des histogrammes pour les distributions.
+
+Règle 19 Qualité de la palette continue
+
+Problème : une palette arc-en-ciel crée de fausses frontières ou des emphases inégales.
+Conséquence : le graphique peut suggérer une structure qui n’existe pas. Le jaune, par exemple, attire l’œil sans représenter une valeur particulière.
+Correction : utiliser une palette séquentielle (une seule teinte du clair au foncé) ou divergente (deux teintes de part et d’autre d’un point central).
+
+Règle 20 Éviter les doubles axes
+
+Problème : deux échelles non comparables partagent le même espace.
+Conséquence : le lecteur est incité à rapprocher des formes qui ne devraient pas l’être. Deux courbes peuvent sembler se croiser ou évoluer ensemble simplement à cause du choix des échelles.
+Correction : séparer les séries en deux graphiques alignés sur le même axe du temps ou les ramener à un indice commun.
+
+Règle 21 Base des aires
+
+Problème : la base d’un graphique en aires est tronquée.
+Conséquence : l’ampleur perçue est gonflée, car la surface remplie sert de preuve visuelle.
+Correction : comme pour les barres, faire partir l’aire de zéro. Sinon, utiliser une simple ligne qui n’a pas besoin de partir de zéro.
+
+Règle 22 Rapport hauteur/largeur cohérent
+
+Problème : la forme de la figure modifie la perception du motif.
+Conséquence : un graphique très large aplatit la variation alors qu’un graphique très haut rend les pentes spectaculaires.
+Correction : garder un format équilibré et le même format pour les graphiques qu’on compare.
+
+Règle 23 Qualité des classes d’histogramme
+
+Problème : le découpage en classes est inadapté.
+Conséquence : trop peu de classes masquent la forme de la distribution alors que trop de classes font paraître le hasard significatif.
+Correction : choisir un nombre de classes intermédiaire puis tester plusieurs découpages pour vérifier que la forme observée est stable.
+
+Règle 24 Cohérence des couleurs catégorielles
+
+Problème : les couleurs changent sans logique claire ou une catégorie est mise en avant sans justification.
+Conséquence : le lecteur peut voir des groupes ou des contrastes qui n’existent pas. Si « Résidentiel » est bleu dans un graphique et orange dans un autre, la comparaison devient impossible.
+Correction : donner à chaque couleur un sens stable. Si une catégorie est mise en avant, le faire volontairement et l’expliquer.
+
+Règle 25 – Référence zéro pour les valeurs divergentes
+
+Problème : des valeurs passent au-dessus et en dessous de zéro sans repère visuel de zéro.
+Conséquence : les hausses et les baisses sont plus difficiles à comparer. Le sens de la variation est aussi moins lisible.
+Correction : tracer une ligne de zéro bien visible. C’est utile pour les variations en %, les écarts et les résidus.
